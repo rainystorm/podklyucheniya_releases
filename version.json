@@ -1,6 +1,6 @@
 {
-  "version": "1.0.12",
-  "buildNumber": 12,
-  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.12/app-release.apk",
-  "changelog": "Загрузка и установка обновлений APK прямо внутри приложения"
+  "version": "1.0.15",
+  "buildNumber": 15,
+  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.15/app-release.apk",
+  "changelog": "Иконка и название Connection, тёмный splash, JetBrains Mono и кнопка проверки обновлений"
 }
