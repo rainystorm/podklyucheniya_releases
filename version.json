@@ -1,6 +1,6 @@
 {
-  "version": "1.0.17",
-  "buildNumber": 17,
-  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.17/app-release.apk",
-  "changelog": "Барабанный счётчик с вибрацией, кнопка «Поделиться приложением» и фикс цветов превью тем"
+  "version": "1.0.18",
+  "buildNumber": 18,
+  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.18/app-release.apk",
+  "changelog": "SpringSimulation, iOS 26-стек Настроек, RepaintBoundary, 3D-наклон, микро-искры, CartoDB/Спутник и OSRM"
 }
