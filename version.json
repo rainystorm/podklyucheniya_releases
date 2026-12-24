@@ -1,6 +1,6 @@
 {
-  "version": "1.0.18",
-  "buildNumber": 18,
-  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.18/app-release.apk",
-  "changelog": "SpringSimulation, iOS 26-стек Настроек, RepaintBoundary, 3D-наклон, микро-искры, CartoDB/Спутник и OSRM"
+  "version": "1.0.19",
+  "buildNumber": 19,
+  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.19/app-release.apk",
+  "changelog": "Обновление Connection: оптимизация дока, чистая карта OSM и полировка UI"
 }
