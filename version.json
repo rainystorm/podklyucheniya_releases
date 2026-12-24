@@ -1,6 +1,6 @@
 {
-  "version": "1.0.19",
-  "buildNumber": 19,
-  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.19/app-release.apk",
-  "changelog": "Обновление Connection: оптимизация дока, чистая карта OSM и полировка UI"
+  "version": "1.0.20",
+  "buildNumber": 20,
+  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.20/app-release.apk",
+  "changelog": "Новые эффекты: mesh-фон, волновой прогресс, pulse-синк и частицы Newton"
 }
