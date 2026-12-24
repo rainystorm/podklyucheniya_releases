@@ -1,6 +1,6 @@
 {
-  "version": "1.0.23",
-  "buildNumber": 23,
-  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.23/app-release.apk",
-  "changelog": "M3 Expressive-спиннеры, AnimatedCheckBadge и чистка старого шейдера"
+  "version": "1.0.25",
+  "buildNumber": 25,
+  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.25/app-release.apk",
+  "changelog": "Огонь FireEffect на счётчике дня от 3 подключений"
 }
