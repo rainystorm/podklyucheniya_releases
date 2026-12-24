@@ -1,6 +1,6 @@
 {
-  "version": "1.0.20",
-  "buildNumber": 20,
-  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.20/app-release.apk",
-  "changelog": "Новые эффекты: mesh-фон, волновой прогресс, pulse-синк и частицы Newton"
+  "version": "1.0.23",
+  "buildNumber": 23,
+  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.23/app-release.apk",
+  "changelog": "M3 Expressive-спиннеры, AnimatedCheckBadge и чистка старого шейдера"
 }
