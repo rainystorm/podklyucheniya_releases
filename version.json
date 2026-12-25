@@ -1,6 +1,6 @@
 {
-  "version": "1.0.25",
-  "buildNumber": 25,
-  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.25/app-release.apk",
-  "changelog": "Огонь FireEffect на счётчике дня от 3 подключений"
+  "version": "1.0.26",
+  "buildNumber": 26,
+  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.26/app-release.apk",
+  "changelog": "Плавное открытие Настроек без лишнего клипа и пересчёта дока"
 }
