@@ -1,6 +1,6 @@
 {
-  "version": "1.0.26",
-  "buildNumber": 26,
-  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.26/app-release.apk",
-  "changelog": "Плавное открытие Настроек без лишнего клипа и пересчёта дока"
+  "version": "1.0.29",
+  "buildNumber": 29,
+  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.29/app-release.apk",
+  "changelog": "Обновление liquid_glass_widgets 1.33.0 и newton_particles 0.4.1"
 }
