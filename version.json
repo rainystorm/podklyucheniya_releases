@@ -1,6 +1,6 @@
 {
-  "version": "1.0.31",
-  "buildNumber": 31,
-  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.31/app-release.apk",
-  "changelog": "Обновление liquid_glass 1.33, newton 0.4.1 и кнопки M3EButton"
+  "version": "1.0.32",
+  "buildNumber": 32,
+  "apkUrl": "https://github.com/rainystorm/podklyucheniya_releases/releases/download/v1.0.32/app-release.apk",
+  "changelog": "Неоновая галочка 120 Гц при добавлении, однотонный фон и плавные Настройки"
 }
